@@ -1,3 +1,6 @@
+## Prerequisites
+.NET 5.0 Desktop Runtime
+
 ## General Usage
 
 1. Download the application from the [Releases page](https://github.com/hahagu/WindowsThumbnailGenerator/releases).
