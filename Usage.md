@@ -1,4 +1,4 @@
-The usage is simple.
+## General Usage
 
 1. Download the application from the [Releases page](https://github.com/hahagu/WindowsThumbnailGenerator/releases).
 2. Start up `Thumbnail Generator.exe`.
