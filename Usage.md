@@ -4,6 +4,7 @@
 ## General Usage
 
 1. Download the application from the [Releases page](https://github.com/hahagu/WindowsThumbnailGenerator/releases).
+> Note: `Publish.zip` is for the GUI application, while the `Publish-Console.zip` is for console usage.
 2. Start up `Thumbnail Generator.exe`.
 3. Choose a directory.
 4. Choose the appropriate settings for your needs.
